@@ -1,6 +1,6 @@
 cask "surge-pilot" do
-  version "0.3.10"
-  sha256 "03284445c8c1b2bd7ba07402f6b7ad814d61ac1c0f5a18af4d915b2e3cdbfc18"
+  version "0.3.11"
+  sha256 "735cf38028283beedfa0738142e3592aede91c74f8d9f32d16bb2bd4e4564795"
 
   url "https://github.com/B1anker/surge-pilot/releases/download/v#{version}/Surge-Pilot-#{version}-macos-arm64.dmg"
   name "Surge Pilot"
